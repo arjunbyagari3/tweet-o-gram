@@ -1,0 +1,21 @@
+
+
+
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2>Resister Form</h2>
+
+<form action="" method="post">
+    {% csrf_token %}
+    {{form.as_p}}
+    <button type="submit">Register</button>
+
+</form>
+
+<p>Already have an account!..</p>
+<a href="{% url 'login' %}"><button type="button">Login</button></a>
+
+
+{% endblock content %}
